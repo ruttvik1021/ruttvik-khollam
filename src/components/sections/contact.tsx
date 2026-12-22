@@ -3,7 +3,7 @@ import SectionHeading from "@/components/sections/section-heading";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/lib/data";
 import { motion } from "framer-motion";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 
 const contactItems = [
   {
@@ -11,12 +11,6 @@ const contactItems = [
     label: "Email",
     value: siteConfig.email,
     href: `mailto:${siteConfig.email}`,
-  },
-  {
-    icon: Phone,
-    label: "Phone",
-    value: siteConfig.phoneDisplay,
-    href: `tel:${siteConfig.phone}`,
   },
   {
     icon: MapPin,
@@ -43,7 +37,7 @@ export default function Contact() {
           transition={{ duration: 0.5 }}
           className="mx-auto max-w-3xl rounded-2xl border border-primary/20 bg-card p-8 shadow-sm sm:p-10"
         >
-          <div className="grid gap-6 sm:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2">
             {contactItems.map((item) => (
               <div key={item.label} className="flex flex-col items-center gap-2 text-center">
                 <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">

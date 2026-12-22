@@ -1,13 +1,11 @@
 export const siteConfig = {
   name: "Ruttvik Khollam",
-  role: "Senior Software Engineer",
-  tagline: "Full Stack Web Developer",
+  role: "Software Engineering Specialist",
+  company: "Dassault Systèmes",
   summary:
     "I build fast, accessible, enterprise-grade web applications with React, Next.js, and TypeScript — from pixel-perfect front-ends to robust Node.js back-ends.",
   location: "Pune, Maharashtra, India",
   email: "rkhollam21@gmail.com",
-  phone: "+919665307459",
-  phoneDisplay: "+91 96653 07459",
   resumeUrl: "/Ruttvik Khollam - Senior Software Engineer.pdf",
   resumeFileName: "Ruttvik_Khollam_Resume.pdf",
   github: "https://www.github.com/ruttvik1021",
@@ -19,12 +17,11 @@ export const navigation = [
   { name: "Home", href: "#home" },
   { name: "Skills", href: "#skills" },
   { name: "Experience", href: "#experience" },
-  { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
 ];
 
 export const stats = [
-  { value: "3+", label: "Years of experience" },
+  { value: "4+", label: "Years of experience" },
   { value: "96+", label: "Lighthouse performance" },
   { value: "20+", label: "Technologies used" },
 ];
@@ -136,66 +133,41 @@ export const experience: {
   achievements: Achievement[];
 }[] = [
   {
-    period: "2022 — Present",
+    period: "2026 — Present",
+    role: "Software Engineering Specialist",
+    company: "Dassault Systèmes",
+    achievements: [
+      {
+        highlight: "Part of the ENOVIA UX team",
+        rest: ", working on the user experience of Dassault Systèmes' ENOVIA brand.",
+      },
+    ],
+  },
+  {
+    period: "May 2022 — Sep 2026",
     role: "Senior Software Engineer",
     company: "Invimatic Technologies",
     achievements: [
       {
         highlight: "Led front-end development",
-        rest: " for various enterprise-grade applications using React, Next.js, and TypeScript, reducing development cycles through modular architecture and reusable components.",
+        rest: " of enterprise-grade applications with React, Next.js, and TypeScript, using modular architecture and reusable components.",
       },
       {
-        highlight: "Optimized application performance",
-        rest: " by implementing component-level lazy loading and srcSet-based image delivery, improving page speed — Lighthouse score: 96+.",
+        highlight: "Improved performance to a 96+ Lighthouse score",
+        rest: " through lazy loading, code splitting, and responsive images.",
       },
       {
-        highlight: "Reduced bundle size",
-        rest: " through dynamic imports and route-based code splitting, resulting in faster first-contentful paint (FCP) and improved user experience on low-end devices.",
+        highlight: "Raised accessibility from 71 to 95+",
+        rest: " on Lighthouse, working to WCAG 2.1 with semantic HTML, ARIA, and keyboard navigation.",
       },
       {
-        highlight: "Ensured WCAG 2.1 accessibility compliance",
-        rest: " using semantic HTML5, ARIA landmarks, and keyboard navigation support — boosted Lighthouse accessibility score from 71 to 95+.",
+        highlight: "Integrated payments and third-party APIs",
+        rest: ", including Stripe, EaseBuzz, and analytics, with secure session handling.",
       },
       {
-        highlight: "Integrated multiple third-party APIs",
-        rest: " (Stripe, EaseBuzz, analytics providers) to streamline payments, authentication, and event tracking.",
-      },
-      {
-        highlight: "Implemented and enforced clean code practices",
-        rest: " using ESLint, Prettier, and Husky for pre-commit checks, reducing merge issues and maintaining team-wide coding standards.",
-      },
-      {
-        highlight: "Worked on secure payment flows",
-        rest: " and session handling, adhering to basic security standards like HTTPS, token storage, and XSS protection.",
-      },
-      {
-        highlight: "Explored WebSockets and SSE",
-        rest: " in internal tooling and PoCs to enable real-time chat and live data syncing features.",
-      },
-      {
-        highlight: "Built a polling mechanism",
-        rest: " to monitor long-running Python-based backend tasks, ensuring seamless UX during async content generation.",
-      },
-      {
-        highlight: "Mentored junior developers",
-        rest: ", improving onboarding efficiency and team contribution.",
-      },
-      {
-        highlight: "Collaborated with cross-functional teams",
-        rest: " (design, product, backend) to implement high-ROI features.",
+        highlight: "Mentored junior developers and set code standards",
+        rest: " with ESLint, Prettier, and Husky, working closely with design, product, and backend teams.",
       },
     ],
-  },
-];
-
-export const projects = [
-  {
-    title: "AkiraFlow: Expense Tracker",
-    description:
-      "A full-featured expense tracking app built with Next.js, server actions, and MongoDB. Effortlessly track your spending, set up budgets, and get insightful visualizations of your financial patterns.",
-    note: "Try it out for free — at least until my free-tier database reaches its limit! 😉",
-    image: "/akiraFlow.png",
-    tags: ["Next.js", "Server Actions", "MongoDB", "Tailwind CSS"],
-    liveUrl: "https://expense-tracker-ashy-beta.vercel.app",
   },
 ];

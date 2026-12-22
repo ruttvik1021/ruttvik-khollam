@@ -16,13 +16,13 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ruttvik-khollam.vercel.app"),
-  title: "Ruttvik Khollam — Senior Software Engineer",
+  title: "Ruttvik Khollam — Software Engineering Specialist",
   description:
-    "Personal portfolio of Ruttvik Khollam, a full stack web developer building fast, accessible applications with React, Next.js, and TypeScript.",
+    "Personal portfolio of Ruttvik Khollam, a Software Engineering Specialist at Dassault Systèmes building fast, accessible applications with React, Next.js, and TypeScript.",
   openGraph: {
-    title: "Ruttvik Khollam — Senior Software Engineer",
+    title: "Ruttvik Khollam — Software Engineering Specialist",
     description:
-      "Personal portfolio of Ruttvik Khollam, a full stack web developer building fast, accessible applications with React, Next.js, and TypeScript.",
+      "Personal portfolio of Ruttvik Khollam, a Software Engineering Specialist at Dassault Systèmes building fast, accessible applications with React, Next.js, and TypeScript.",
     url: "https://ruttvik-khollam.vercel.app",
     siteName: "Ruttvik Khollam",
     type: "website",

@@ -2,7 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { siteConfig, stats } from "@/lib/data";
 import { motion } from "framer-motion";
-import { ArrowRight, DownloadIcon, Github, Linkedin, MapPin } from "lucide-react";
+import { ArrowRight, Github, Linkedin, MapPin } from "lucide-react";
 import Link from "next/link";
 
 const fadeUp = {
@@ -41,7 +41,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
-            {siteConfig.role}
+            Currently at {siteConfig.company}
           </motion.p>
 
           <motion.h1
@@ -52,7 +52,7 @@ export default function Hero() {
             Hi, I&apos;m{" "}
             <span className="text-gradient">{siteConfig.name}</span>
             <span className="block text-muted-foreground">
-              {siteConfig.tagline}
+              {siteConfig.role}
             </span>
           </motion.h1>
 
@@ -70,15 +70,7 @@ export default function Hero() {
             className="flex flex-wrap items-center justify-center gap-3"
           >
             <Button asChild size="lg">
-              <a
-                href={siteConfig.resumeUrl}
-                download={siteConfig.resumeFileName}
-              >
-                Download resume <DownloadIcon className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
-            <Button asChild size="lg" variant="secondary">
-              <Link href="#projects">
+              <Link href="#experience">
                 View my work <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>
