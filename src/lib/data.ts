@@ -133,13 +133,18 @@ export const experience: {
   achievements: Achievement[];
 }[] = [
   {
-    period: "Current",
+    period: "2026 — Present",
     role: "Software Engineering Specialist",
     company: "Dassault Systèmes",
-    achievements: [],
+    achievements: [
+      {
+        highlight: "Part of the ENOVIA UX team",
+        rest: ", working on the user experience of Dassault Systèmes' ENOVIA brand.",
+      },
+    ],
   },
   {
-    period: "Joined 2022",
+    period: "May 2022 — Sep 2026",
     role: "Senior Software Engineer",
     company: "Invimatic Technologies",
     achievements: [
