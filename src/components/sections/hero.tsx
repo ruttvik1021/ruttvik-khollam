@@ -2,7 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { siteConfig, stats } from "@/lib/data";
 import { motion } from "framer-motion";
-import { ArrowRight, DownloadIcon, Github, Linkedin, MapPin } from "lucide-react";
+import { ArrowRight, Github, Linkedin, MapPin } from "lucide-react";
 import Link from "next/link";
 
 const fadeUp = {
@@ -70,14 +70,6 @@ export default function Hero() {
             className="flex flex-wrap items-center justify-center gap-3"
           >
             <Button asChild size="lg">
-              <a
-                href={siteConfig.resumeUrl}
-                download={siteConfig.resumeFileName}
-              >
-                Download resume <DownloadIcon className="ml-2 h-4 w-4" />
-              </a>
-            </Button>
-            <Button asChild size="lg" variant="secondary">
               <Link href="#experience">
                 View my work <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
