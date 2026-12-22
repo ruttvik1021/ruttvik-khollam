@@ -35,19 +35,21 @@ export default function Experience() {
                 <h3 className="mt-2 text-2xl font-bold">{job.role}</h3>
                 <p className="mt-1 text-muted-foreground">{job.company}</p>
 
-                <ul className="mt-6 space-y-3">
-                  {job.achievements.map((achievement, index) => (
-                    <li key={index} className="flex gap-3 leading-relaxed">
-                      <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-primary" />
-                      <span className="text-sm text-muted-foreground">
-                        <strong className="font-semibold text-foreground">
-                          {achievement.highlight}
-                        </strong>
-                        {achievement.rest}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
+                {job.achievements.length > 0 && (
+                  <ul className="mt-6 space-y-3">
+                    {job.achievements.map((achievement, index) => (
+                      <li key={index} className="flex gap-3 leading-relaxed">
+                        <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-primary" />
+                        <span className="text-sm text-muted-foreground">
+                          <strong className="font-semibold text-foreground">
+                            {achievement.highlight}
+                          </strong>
+                          {achievement.rest}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </motion.article>
           ))}

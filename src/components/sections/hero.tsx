@@ -41,7 +41,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
             </span>
-            {siteConfig.role}
+            Currently at {siteConfig.company}
           </motion.p>
 
           <motion.h1
@@ -52,7 +52,7 @@ export default function Hero() {
             Hi, I&apos;m{" "}
             <span className="text-gradient">{siteConfig.name}</span>
             <span className="block text-muted-foreground">
-              {siteConfig.tagline}
+              {siteConfig.role}
             </span>
           </motion.h1>
 
@@ -78,7 +78,7 @@ export default function Hero() {
               </a>
             </Button>
             <Button asChild size="lg" variant="secondary">
-              <Link href="#projects">
+              <Link href="#experience">
                 View my work <ArrowRight className="ml-2 h-4 w-4" />
               </Link>
             </Button>

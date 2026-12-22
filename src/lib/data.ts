@@ -1,13 +1,11 @@
 export const siteConfig = {
   name: "Ruttvik Khollam",
-  role: "Senior Software Engineer",
-  tagline: "Full Stack Web Developer",
+  role: "Software Engineering Specialist",
+  company: "Dassault Systèmes",
   summary:
     "I build fast, accessible, enterprise-grade web applications with React, Next.js, and TypeScript — from pixel-perfect front-ends to robust Node.js back-ends.",
   location: "Pune, Maharashtra, India",
   email: "rkhollam21@gmail.com",
-  phone: "+919665307459",
-  phoneDisplay: "+91 96653 07459",
   resumeUrl: "/Ruttvik Khollam - Senior Software Engineer.pdf",
   resumeFileName: "Ruttvik_Khollam_Resume.pdf",
   github: "https://www.github.com/ruttvik1021",
@@ -19,12 +17,11 @@ export const navigation = [
   { name: "Home", href: "#home" },
   { name: "Skills", href: "#skills" },
   { name: "Experience", href: "#experience" },
-  { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
 ];
 
 export const stats = [
-  { value: "3+", label: "Years of experience" },
+  { value: "4+", label: "Years of experience" },
   { value: "96+", label: "Lighthouse performance" },
   { value: "20+", label: "Technologies used" },
 ];
@@ -136,7 +133,13 @@ export const experience: {
   achievements: Achievement[];
 }[] = [
   {
-    period: "2022 — Present",
+    period: "Current",
+    role: "Software Engineering Specialist",
+    company: "Dassault Systèmes",
+    achievements: [],
+  },
+  {
+    period: "Joined 2022",
     role: "Senior Software Engineer",
     company: "Invimatic Technologies",
     achievements: [
@@ -185,17 +188,5 @@ export const experience: {
         rest: " (design, product, backend) to implement high-ROI features.",
       },
     ],
-  },
-];
-
-export const projects = [
-  {
-    title: "AkiraFlow: Expense Tracker",
-    description:
-      "A full-featured expense tracking app built with Next.js, server actions, and MongoDB. Effortlessly track your spending, set up budgets, and get insightful visualizations of your financial patterns.",
-    note: "Try it out for free — at least until my free-tier database reaches its limit! 😉",
-    image: "/akiraFlow.png",
-    tags: ["Next.js", "Server Actions", "MongoDB", "Tailwind CSS"],
-    liveUrl: "https://expense-tracker-ashy-beta.vercel.app",
   },
 ];

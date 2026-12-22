@@ -13,7 +13,7 @@ export default function Footer() {
               <span className="text-gradient">{siteConfig.name}</span>
             </Link>
             <p className="mt-1 text-sm text-muted-foreground">
-              Full Stack Web Developer specializing in modern web technologies.
+              {siteConfig.role} at {siteConfig.company}
             </p>
           </div>
 
